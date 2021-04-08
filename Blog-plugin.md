@@ -1,7 +1,8 @@
 ToDo
 BE
 [B_001]У плагина есть свои настройки в админке
-
+TC_001: https://github.com/dwayned84/formy/wiki/Blog-plugin/_edit
+TC_002: https://github.com/dwayned84/formy/wiki/Blog-plugin/_edit
 
 Плагин можно активировать/деактивировать, если клиент захочет сайт без блогов
 Нужна настройка по тому сколько блог постов отображается в листингах на одной странице. (добавлять пагинацию) касается всех секций (latest/top rated/most discussed)
